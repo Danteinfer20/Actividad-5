@@ -1,0 +1,44 @@
+[
+  {
+    "_id": 101,
+    "nombre": "Laptop HP",
+    "categoria": "Electrónica",
+    "precio": 1500,
+    "stock": 25
+  },
+  {
+    "_id": 102,
+    "nombre": "Mouse Logitech",
+    "categoria": "Accesorios",
+    "precio": 50,
+    "stock": 100
+  },
+  {
+    "_id": 103,
+    "nombre": "Teclado Mecánico",
+    "categoria": "Accesorios",
+    "precio": 150,
+    "stock": 50
+  },
+  {
+    "_id": 104,
+    "nombre": "Monitor Samsung 27\"",
+    "categoria": "Electrónica",
+    "precio": 800,
+    "stock": 30
+  },
+  {
+    "_id": 105,
+    "nombre": "iPhone 14",
+    "categoria": "Smartphones",
+    "precio": 2500,
+    "stock": 15
+  },
+  {
+    "_id": 106,
+    "nombre": "Tablet Samsung",
+    "categoria": "Electrónica",
+    "precio": 1200,
+    "stock": 20
+  }
+]

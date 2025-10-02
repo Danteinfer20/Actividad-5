@@ -1,0 +1,37 @@
+[
+  {
+    "_id": 1,
+    "nombre": "Juan Pérez",
+    "email": "juan@email.com",
+    "pais": "Colombia",
+    "ciudad": "Bogotá"
+  },
+  {
+    "_id": 2,
+    "nombre": "María González",
+    "email": "maria@email.com",
+    "pais": "Colombia",
+    "ciudad": "Medellín"
+  },
+  {
+    "_id": 3,
+    "nombre": "Carlos Ramírez",
+    "email": "carlos@email.com",
+    "pais": "México",
+    "ciudad": "Ciudad de México"
+  },
+  {
+    "_id": 4,
+    "nombre": "Ana López",
+    "email": "ana@email.com",
+    "pais": "Colombia",
+    "ciudad": "Cali"
+  },
+  {
+    "_id": 5,
+    "nombre": "Pedro Martínez",
+    "email": "pedro@email.com",
+    "pais": "Argentina",
+    "ciudad": "Buenos Aires"
+  }
+]

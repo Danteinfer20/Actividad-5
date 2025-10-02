@@ -1,0 +1,58 @@
+[
+  {
+    "_id": 1001,
+    "usuario_id": 1,
+    "producto_id": 101,
+    "cantidad": 1,
+    "fecha": "2025-01-15",
+    "total": 1500
+  },
+  {
+    "_id": 1002,
+    "usuario_id": 2,
+    "producto_id": 102,
+    "cantidad": 2,
+    "fecha": "2025-01-16",
+    "total": 100
+  },
+  {
+    "_id": 1003,
+    "usuario_id": 1,
+    "producto_id": 105,
+    "cantidad": 1,
+    "fecha": "2025-01-18",
+    "total": 2500
+  },
+  {
+    "_id": 1004,
+    "usuario_id": 3,
+    "producto_id": 104,
+    "cantidad": 1,
+    "fecha": "2025-01-20",
+    "total": 800
+  },
+  {
+    "_id": 1005,
+    "usuario_id": 4,
+    "producto_id": 106,
+    "cantidad": 1,
+    "fecha": "2025-01-22",
+    "total": 1200
+  },
+  {
+    "_id": 1006,
+    "usuario_id": 2,
+    "producto_id": 103,
+    "cantidad": 1,
+    "fecha": "2025-01-25",
+    "total": 150
+  },
+  {
+    "_id": 1007,
+    "usuario_id": 5,
+    "producto_id": 105,
+    "cantidad": 1,
+    "fecha": "2025-01-28",
+    "total": 2500
+  }
+]
